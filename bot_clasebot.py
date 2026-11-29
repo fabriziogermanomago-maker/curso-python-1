@@ -85,9 +85,9 @@ async def mem(ctx):
 
 
 # Obtener el token de forma segura
-TOKEN = os.getenv("MTU3NDA5NTM5MjA1ODkwODg2NQ.GEm0RW.lcaAhBPoZ4Als6m6H207Jc-AjYvozaOt7fpS-E")
+TOKEN = os.getenv("token")
 
-TOKEN = "MTU3NDA5NTM5MjA1ODkwODg2NQ.GEm0RW.lcaAhBPoZ4Als6m6H207Jc-AjYvozaOt7fpS-E"
+TOKEN = "token"
 
 
-bot.run("MTU3NDA5NTM5MjA1ODkwODg2NQ.GEm0RW.lcaAhBPoZ4Als6m6H207Jc-AjYvozaOt7fpS-E")
+bot.run("token")
